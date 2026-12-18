@@ -9,8 +9,6 @@ This pack makes leaves extra bushy using a unified `bushy` texture layer for
 every leaf type, with additional cross-planes at 0/45/90/135° for a full,
 symmetric canopy.
 
-![Super Bushy Leaves](docs/assets/logo_better_leaves_re.png)
-
 **Works with every other resource pack — put it on top.**
 
 ## Versions
