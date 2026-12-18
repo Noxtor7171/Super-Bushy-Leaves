@@ -1,0 +1,9 @@
+{
+    "parent": "block/template_leaves_cross",
+    "textures": {
+        "all": "block/yellow_poplar_leaves",
+        "bushy_top": "block/yellow_poplar_leaves_bushy_top",
+        "bushy_bottom": "block/yellow_poplar_leaves_bushy_bottom",
+        "bushy": "block/yellow_poplar_leaves_bushy"
+    }
+}

@@ -1,0 +1,16 @@
+Super Bushy Leaves
+==================
+
+Derived from Better Leaves by PandaDEV,
+https://modrinth.com/resourcepack/betterleaves (MIT licence).
+
+Substantive changes in this fork:
+
+  * reworked the leaf rendering: a unified `bushy` texture per leaf type
+    (14 textures, including 3 poplar variants) as an extra centred cross-plane
+    layer at 0/45/90/135 degrees, making the leaves substantially bushier;
+  * the original top/bottom bushy textures remain as the base layer;
+  * version ranges split into 1.14-1.21.8 and 1.21.9-26.4.1;
+  * author's own icon and branding.
+
+The original author does not endorse or sponsor this fork.

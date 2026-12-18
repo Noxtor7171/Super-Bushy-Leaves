@@ -1,0 +1,9 @@
+{
+    "parent": "block/template_leaves_cross",
+    "textures": {
+        "all": "block/birch_leaves",
+        "bushy_top": "block/birch_leaves_bushy_top",
+        "bushy_bottom": "block/birch_leaves_bushy_bottom",
+        "bushy": "block/birch_leaves_bushy"
+    }
+}
