@@ -1,5 +1,5 @@
 # Super Bushy Leaves
-<img align="right" src="docs/assets/icon.png" alt="Super Bushy Leaves" height="72" />
+<img align="right" src="icon.png" alt="Super Bushy Leaves" height="72" />
 
 **Super Bushy Leaves** is an unofficial fork of
 [Better Leaves](https://modrinth.com/resourcepack/betterleaves) by PandaDEV
