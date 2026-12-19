@@ -23,6 +23,6 @@ This is **not a reupload** — the leaf rendering system has been reworked:
 
 **Works with every other resource pack, just put it on the very top.**
 
-Better Leaves is a texture pack that adds bushy leaves to the game.
+Super Bushy Leaves is a texture pack that adds bushy leaves to the game.
 
 [Original author's website](https://pandadev.net)
